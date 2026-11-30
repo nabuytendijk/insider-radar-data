@@ -16,6 +16,22 @@
   "toelichting": "verband met aandelenoptieprogramma"
  },
  {
+  "id": "ENR-2026-11-19-bf-VinodP-8735-v-301120261446",
+  "ticker": "ENR",
+  "naam": "Siemens Energy",
+  "status": "Watchlist",
+  "datum": "2026-11-19",
+  "persoon": "Vinod Philip",
+  "rol": "Vorstand",
+  "type": "verkoop",
+  "aantal": 8735,
+  "koers": 129.07,
+  "valuta": "EUR",
+  "bron": "BaFin (Duitsland)",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "SU-2026-11-17-amf-D1151804-k",
   "ticker": "SU",
   "naam": "Schneider Electric",
