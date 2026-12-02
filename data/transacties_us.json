@@ -1,5 +1,37 @@
 [
  {
+  "id": "AAPL-2026-11-27-000114036126046128-1",
+  "ticker": "AAPL",
+  "naam": "Apple",
+  "status": "Watchlist",
+  "datum": "2026-11-27",
+  "persoon": "Khan Sabih",
+  "rol": "COO",
+  "type": "verkoop",
+  "aantal": 55000,
+  "koers": 356.26,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
+  "id": "AAPL-2026-11-25-000114036126046128-0",
+  "ticker": "AAPL",
+  "naam": "Apple",
+  "status": "Watchlist",
+  "datum": "2026-11-25",
+  "persoon": "Khan Sabih",
+  "rol": "COO",
+  "type": "verkoop",
+  "aantal": 55000,
+  "koers": 349.38,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "AMZN-2026-11-24-000155797926000010-10",
   "ticker": "AMZN",
   "naam": "Amazon",
