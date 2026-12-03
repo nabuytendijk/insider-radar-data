@@ -1,5 +1,21 @@
 [
  {
+  "id": "UNA-2026-11-26-615C39A8-0",
+  "ticker": "UNA",
+  "naam": "Unilever",
+  "status": "Watchlist",
+  "datum": "2026-11-26",
+  "persoon": "Slater R.",
+  "rol": "Bestuur",
+  "type": "verkoop",
+  "aantal": 39472,
+  "koers": 50.5,
+  "valuta": "GBP",
+  "bron": "AFM-register",
+  "controle": "ja",
+  "toelichting": "koers wijkt af van de beurskoers (60.66); korting of andere valuta?"
+ },
+ {
   "id": "ASRNL-2026-11-25-1A5D207E-0",
   "ticker": "ASRNL",
   "naam": "ASR Nederland",
