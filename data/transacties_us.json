@@ -1,5 +1,21 @@
 [
  {
+  "id": "GOOGL-2026-12-01-000119312526485640-0",
+  "ticker": "GOOGL",
+  "naam": "Alphabet",
+  "status": "Watchlist",
+  "datum": "2026-12-01",
+  "persoon": "ARNOLD FRANCES",
+  "rol": "Bestuurder / commissaris",
+  "type": "verkoop",
+  "aantal": 82,
+  "koers": 291.67,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "AAPL-2026-11-27-000114036126046128-1",
   "ticker": "AAPL",
   "naam": "Apple",
