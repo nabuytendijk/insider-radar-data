@@ -1,5 +1,21 @@
 [
  {
+  "id": "NEM-2026-12-03-000160066426000012-0",
+  "ticker": "NEM",
+  "naam": "Newmont",
+  "status": "Watchlist",
+  "datum": "2026-12-03",
+  "persoon": "Tabolt Brian",
+  "rol": "Chief Financial Officer",
+  "type": "verkoop",
+  "aantal": 5814,
+  "koers": 112.25,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "GOOGL-2026-12-01-000119312526485640-0",
   "ticker": "GOOGL",
   "naam": "Alphabet",
