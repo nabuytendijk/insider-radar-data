@@ -1,5 +1,37 @@
 [
  {
+  "id": "UNA-2026-12-07-BF69DACC-0",
+  "ticker": "UNA",
+  "naam": "Unilever",
+  "status": "Watchlist",
+  "datum": "2026-12-07",
+  "persoon": "Ecclissato R.",
+  "rol": "Bestuur",
+  "type": "verkoop",
+  "aantal": 20506,
+  "koers": 61.59,
+  "valuta": "EUR",
+  "bron": "AFM-register",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
+  "id": "UNA-2026-12-07-BF69DACC-1",
+  "ticker": "UNA",
+  "naam": "Unilever",
+  "status": "Watchlist",
+  "datum": "2026-12-07",
+  "persoon": "Ecclissato R.",
+  "rol": "Bestuur",
+  "type": "verkoop",
+  "aantal": 44819,
+  "koers": 51.23,
+  "valuta": "GBP",
+  "bron": "AFM-register",
+  "controle": "ja",
+  "toelichting": "koers wijkt af van de beurskoers (61.92); korting of andere valuta?"
+ },
+ {
   "id": "VOLO-2026-12-04-fi-Björn-20876-k",
   "ticker": "VOLO",
   "naam": "Volati",
