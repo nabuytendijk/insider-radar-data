@@ -1,5 +1,21 @@
 [
  {
+  "id": "NVDA-2026-12-07-000181822426000008-0",
+  "ticker": "NVDA",
+  "naam": "Nvidia",
+  "status": "Watchlist",
+  "datum": "2026-12-07",
+  "persoon": "Dabiri John",
+  "rol": "Bestuurder / commissaris",
+  "type": "verkoop",
+  "aantal": 439,
+  "koers": 129.72,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "NEM-2026-12-03-000160066426000012-0",
   "ticker": "NEM",
   "naam": "Newmont",
