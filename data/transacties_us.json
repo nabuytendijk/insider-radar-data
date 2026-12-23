@@ -1,5 +1,21 @@
 [
  {
+  "id": "VST-2026-12-21-000170363426000010-0",
+  "ticker": "VST",
+  "naam": "Vistra",
+  "status": "Watchlist",
+  "datum": "2026-12-21",
+  "persoon": "Moore Stephanie Zapata",
+  "rol": "EVP and General Counsel",
+  "type": "verkoop",
+  "aantal": 200,
+  "koers": 150.005,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "AAPL-2026-12-16-000114036126048649-2",
   "ticker": "AAPL",
   "naam": "Apple",
