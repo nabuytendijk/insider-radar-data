@@ -1,5 +1,37 @@
 [
  {
+  "id": "TTE-2026-12-22-amf-D1167901-v",
+  "ticker": "TTE",
+  "naam": "TotalEnergies",
+  "status": "Watchlist",
+  "datum": "2026-12-22",
+  "persoon": "Jean-pierre Sbraire",
+  "rol": "Directeur Financier - Chief Financial Officer",
+  "type": "verkoop",
+  "aantal": 6540,
+  "koers": 78.9697,
+  "valuta": "EUR",
+  "bron": "AMF (Frankrijk)",
+  "controle": "nee",
+  "toelichting": "verband met aandelenoptieprogramma"
+ },
+ {
+  "id": "SAN-2026-12-21-amf-D1167803-v",
+  "ticker": "SAN",
+  "naam": "Sanofi",
+  "status": "Watchlist",
+  "datum": "2026-12-21",
+  "persoon": "Brendan O'callaghan",
+  "rol": "Vice-Président Exécutif, Manufacturing and Suppy",
+  "type": "verkoop",
+  "aantal": 2230,
+  "koers": 96.97,
+  "valuta": "EUR",
+  "bron": "AMF (Frankrijk)",
+  "controle": "nee",
+  "toelichting": "verband met aandelenoptieprogramma"
+ },
+ {
   "id": "SAN-2026-12-14-amf-D1166202-k",
   "ticker": "SAN",
   "naam": "Sanofi",
