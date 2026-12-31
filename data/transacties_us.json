@@ -1,5 +1,21 @@
 [
  {
+  "id": "AAPL-2026-12-29-000114036126049908-0",
+  "ticker": "AAPL",
+  "naam": "Apple",
+  "status": "Watchlist",
+  "datum": "2026-12-29",
+  "persoon": "Newstead Jennifer",
+  "rol": "SVP, GC and Government Affairs",
+  "type": "verkoop",
+  "aantal": 2480,
+  "koers": 344.24,
+  "valuta": "USD",
+  "bron": "SEC EDGAR Form 4",
+  "controle": "nee",
+  "toelichting": ""
+ },
+ {
   "id": "AVGO-2026-12-23-000173016826000102-1",
   "ticker": "AVGO",
   "naam": "Broadcom",
